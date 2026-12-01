@@ -1,0 +1,6 @@
+# Exclude notebook folders
+notebooks v1/
+notebooks_online/
+*.zip
+__pycache__/
+*.pyc
