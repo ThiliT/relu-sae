@@ -1,5 +1,5 @@
 """
-sae_analysis: the per-site driver of the plan (Steps 1-11; Step 12 is in sae_edits, plots in sae_pages).
+sae_analysis: the per-site driver of the plan (Steps 1-11; Step 12 is in sae_edits).
 
     an = Analysis('vanilla', 'UCIHAR', 2)
     an.step1_scope(); an.step2_describe(); an.step3_rules(); an.step4_encode(); an.step5_latents()

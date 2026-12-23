@@ -1,1 +1,0 @@
-C:\Program Files\Python38\python.exe: can't open file 'smoke_probe_nb.py': [Errno 2] No such file or directory

@@ -665,7 +665,7 @@ def train(cfg: Config, data: ActivationData, verbose: bool = True) -> Tuple[Spar
     out = Path(cfg.out_dir)
     out.mkdir(parents=True, exist_ok=True)
     log_path, ckpt_path = out / "log.jsonl", out / "ckpt.pt"
-    # where the activations came from (set by online_acts for activations captured on the fly; None for HDF5 files):
+    # where the activations came from (set by forda_acts for activations captured on the fly; None for HDF5 files):
     # stored in ckpt.pt / sae_best.pt / sae_final.pt so an SAE without an activation file stays traceable
     source = getattr(data, "source", None)
     src_extra = {"source": source} if source else {}

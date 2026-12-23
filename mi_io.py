@@ -10,7 +10,7 @@ transformer classifiers of this project:
 on UCI HAR, ECG5000 and PEMS-SF. One self-contained file per model x dataset: {model}_{dataset}.h5
 
 FordA (1.1): supported by the loaders, the checks and the hooks, but no activation file is written for it. The SAE
-notebooks capture its activations on the fly (relu_sae/online_acts.py uses Capture up to pass_a, then hooks one block).
+notebooks capture its activations on the fly (relu_sae/forda_acts.py uses Capture up to pass_a, then hooks one block).
 
 What is captured: the FINAL OUTPUT of three encoder blocks (start = block 1, middle = block (L+1)//2 (lower middle),
 end = block L) for every train and test sample, in file order (train first). For a 1-layer model the start is the
